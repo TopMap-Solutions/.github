@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="files/topmap_logo.png" alt="TopMap Solutions" width="160">
+  <img src="../files/topmap_logo.png" alt="TopMap Solutions" width="160">
 
   <h1>TopMap Solutions</h1>
   <br>
