@@ -10,7 +10,7 @@
   <a href="https://topmapsolutions.com">Website</a> ·
   <a href="https://www.linkedin.com/company/topmap-solutions">LinkedIn</a> ·
   <a href="https://www.facebook.com/topmapsolutions">Facebook</a> ·
-  <a href="mailto:joshdels@topmapsolutions.com">Contact</a>
+  <a href="mailto:info@topmapsolutions.com">Contact</a>
 </div>
 
 <br>
@@ -122,7 +122,7 @@ TopMap Solutions aims to help bridge this gap through practical tools for land p
 We welcome collaboration with LGUs, land professionals, technology partners, researchers, and organizations working to improve land information in the Philippines.
 
 🌐 **Website:** https://topmapsolutions.com  
-📧 **Email:** joshdels@topmapsolutions.com  
+📧 **Email:** info@topmapsolutions.com  
 📘 **Facebook:** https://www.facebook.com/topmapsolutions
 
 <br>
