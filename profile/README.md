@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="../files/topmap_logo.png" alt="TopMap Solutions" width="160">
 
@@ -5,7 +6,7 @@
 
   <p><strong>Smarter Land Records. Better Land Decisions.</strong></p>
 
-  <p>Building modern land information solutions for the Philippines.</p>
+  <p>Building the future of land information systems in the Philippines.</p>
 
   <a href="https://topmapsolutions.com">Website</a> ·
   <a href="https://www.linkedin.com/company/topmap-solutions">LinkedIn</a> ·
@@ -15,119 +16,177 @@
 
 <br>
 
-## About us
+## About Us
 
-**TopMap Solutions** is a Philippine-based geospatial technology company focused on modernizing land information systems.
+**TopMap Solutions** is a Philippine-based geospatial technology company specializing in land information systems, spatial data engineering, and GIS software development.
 
-We help local government units (LGUs), land professionals, and organizations transform fragmented land records, survey data, and traditional mapping workflows into accessible digital solutions.
+We help local government units (LGUs), land professionals, and organizations modernize the way they create, manage, integrate, and access land information.
 
-Our mission is simple:
+Through practical software, automation, and integrated spatial technologies, we transform fragmented records and traditional mapping workflows into organized, accessible, and reliable digital systems.
 
-**Make Philippine land information more accessible, organized, and useful for everyday decisions.**
+Starting in Southern Philippines, we aim to build technologies that address real land information challenges across the country.
 
-## Our products
+## Our Mission
 
-### 🗺️ Parcel Buddy
-**Simplifying Philippine parcel plotting and mapping.**
+To make land information more accessible, accurate, organized, and useful by delivering reliable geospatial technologies that simplify workflows and support better decisions.
 
-Parcel Buddy is our land mapping solution designed for Philippine land professionals and local government workflows.
+## Our Vision
 
-Key capabilities include:
+To become a trusted provider of modern and integrated land information systems in the Philippines, contributing to a future where land information is connected, accessible, and effectively managed.
 
-- Parcel plotting using survey bearings and distances
-- Interactive parcel and boundary visualization
-- Basemap integration and geographic reference tools
-- Parcel information search
-- CAD and GIS workflow support
-- Digital mapping and plotting utilities
+## Our Products
 
-### 📂 Parcel Manager
-**Organizing land records. Simplifying parcel management.**
+TopMap Solutions is developing an interconnected ecosystem of software products that supports the land information lifecycle — from parcel mapping and validation to data management, synchronization, and organizational access.
 
-Parcel Manager focuses on managing, organizing, and retrieving parcel information through structured digital workflows.
+### Parcel Buddy
 
-Its intended capabilities include:
+**Simplifying parcel mapping and cadastral workflows.**
 
-- Digital parcel records and information management
-- Parcel search, filtering, and retrieval
+An AutoCAD-based productivity tool designed for land assessors, GIS technicians, and land professionals working with Philippine cadastral and parcel datasets.
+
+Key capabilities:
+
+- Parcel mapping and digitization
+- PRS92 georeferencing
+- Online and offline basemap integration
+- Parcel information search and retrieval
+- Automated parcel validation and quality inspection
+- Parcel subdivision utilities
+- Sketch plans and vicinity maps
+- CAD workflow automation
+
+### Parcel Manager
+
+**Organizing parcel records into a unified spatial database.**
+
+A desktop application designed to consolidate, organize, manage, and retrieve parcel information from multiple spatial datasets.
+
+Key capabilities:
+
+- Parcel dataset consolidation
+- Centralized parcel management
 - Spatial and attribute data organization
-- Parcel boundary and location visualization
-- Land information database integration
-- Streamlined records management for LGUs and land professionals
+- Parcel search and visualization
+- Barangay-level dataset management
+- Spatial data synchronization workflows
+- Integration with Central Hub
 
-Our goal is to reduce dependence on scattered files and manual record retrieval.
+### GIS Sync
 
-### 🏛️ Central Hub
-**Connecting land information in one place.**
+**Connecting desktop GIS workflows to centralized spatial information.**
 
-*In development*
+A QGIS plugin designed to simplify the integration and synchronization of spatial datasets between desktop GIS environments and Central Hub.
 
-Central Hub is our planned web-based land information platform for connecting parcel records, spatial data, and organizational workflows.
+Its development focuses on:
 
-Our vision includes:
+- Spatial data uploading and synchronization
+- QGIS workflow automation
+- Centralized spatial data management
+- Data interoperability
+- Collaborative GIS workflows
+- Spatial dataset version management
+
+### Central Hub
+
+**Connecting organizational land information in one place.**
+
+A web-based geospatial platform designed to integrate land records, spatial datasets, and organizational workflows into a centralized and accessible environment.
+
+Its development focuses on:
 
 - Centralized land and parcel information
 - Interactive Web GIS mapping
+- Land use and zoning information
+- Building and infrastructure datasets
+- Hazard and environmental information
 - Spatial database management
-- GIS data integration and synchronization
-- Secure organizational access
-- AI-assisted land information search and analysis
+- Organizational access and collaboration
+- Spatial analytics and reporting
+- API integration and interoperability
+- Multi-device accessibility
 
-Together, these solutions support our long-term vision of an integrated land information ecosystem.
+Together, these products form the foundation of an integrated land information ecosystem.
 
-## What we do
+## What We Do
 
-- **Land Information Systems** — Digital systems for organizing and accessing land records
-- **Parcel Mapping & Digitization** — Converting survey plans, CAD files, and geographic datasets into structured spatial information
-- **Parcel Data Management** — Organizing parcel attributes, boundaries, and associated land information
-- **Web GIS Development** — Interactive mapping platforms and location-based applications
-- **GIS Data Engineering** — Spatial data conversion, validation, integration, and database development
-- **GIS Automation & AI** — Reducing repetitive geospatial work through practical automation
+- **Land Information Systems** — Developing digital platforms for managing, integrating, and accessing land information.
+- **Cadastral and Parcel Mapping** — Modernizing parcel mapping, digitization, validation, and management workflows.
+- **Spatial Data Engineering** — Processing, transforming, validating, and integrating geographic datasets.
+- **GIS Software Development** — Building desktop applications, GIS plugins, web platforms, and custom spatial solutions.
+- **GIS Automation** — Reducing repetitive work through practical software engineering and automated workflows.
+- **Spatial Data Infrastructure** — Developing reliable spatial databases, data synchronization systems, and interoperable services.
+- **Technical Consulting** — Helping organizations identify and implement practical solutions to land information challenges.
 
-## Who we serve
+## Who We Serve
 
-🏛️ **Local Government Units**
-Parcel mapping, land records, assessment support, and GIS modernization.
+### Local Government Units
 
-📐 **Surveyors & Land Professionals**
-Parcel plotting, boundary visualization, survey preparation, and digital land workflows.
+City, municipal, and provincial government offices seeking to modernize land assessment, cadastral mapping, planning, and spatial information management.
 
-🏙️ **Planners & Organizations**
-Web mapping, spatial databases, infrastructure analysis, and land information management.
+### Land Professionals
 
-## Our technology
+Surveyors, geodetic engineers, land assessors, GIS technicians, and other professionals working with land and spatial information.
 
-![GIS](https://img.shields.io/badge/GIS-Geospatial-2989D2?style=flat-square&labelColor=0B1626)
-![Land Information](https://img.shields.io/badge/Land-Information-2989D2?style=flat-square&labelColor=0B1626)
-![Web GIS](https://img.shields.io/badge/Web-GIS-2989D2?style=flat-square&labelColor=0B1626)
-![Spatial Data](https://img.shields.io/badge/Spatial-Data-2989D2?style=flat-square&labelColor=0B1626)
-![AI](https://img.shields.io/badge/Applied-AI-2989D2?style=flat-square&labelColor=0B1626)
+### Planning and Development Organizations
 
-We combine geospatial engineering, modern software development, and automation to build practical land information tools.
+Organizations working with land use, infrastructure planning, environmental management, and geographic information.
 
-Our work spans desktop GIS, web applications, spatial databases, and intelligent geographic workflows.
+### Engineering and Technology Partners
 
-## Our vision
+Organizations seeking reliable geospatial software, spatial data engineering, automation, and system integration services.
 
-We believe that better land information leads to better decisions.
+## Our Technology
 
-The Philippines still relies heavily on fragmented records, manual parcel plotting, and disconnected mapping workflows.
+![Land Information](https://img.shields.io/badge/Land-Information-C47A36?style=flat-square&labelColor=3D2B1F)
+![GIS](https://img.shields.io/badge/GIS-Geospatial-C47A36?style=flat-square&labelColor=3D2B1F)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-Development-C47A36?style=flat-square&labelColor=3D2B1F)
+![QGIS](https://img.shields.io/badge/QGIS-Development-C47A36?style=flat-square&labelColor=3D2B1F)
+![Web GIS](https://img.shields.io/badge/Web-GIS-C47A36?style=flat-square&labelColor=3D2B1F)
+![PostGIS](https://img.shields.io/badge/Spatial-Databases-C47A36?style=flat-square&labelColor=3D2B1F)
+![Automation](https://img.shields.io/badge/GIS-Automation-C47A36?style=flat-square&labelColor=3D2B1F)
 
-TopMap Solutions aims to help bridge this gap through practical tools for land professionals and integrated land information systems.
+We combine geospatial engineering, software development, spatial databases, and automation to build practical and sustainable land information solutions.
 
-**Starting locally. Building for the Philippines.**
+Our approach supports both established enterprise technologies and open-source geospatial ecosystems.
 
-## Work with us
+## Our Principles
 
-We welcome collaboration with LGUs, land professionals, technology partners, researchers, and organizations working to improve land information in the Philippines.
+- **Customer-focused development** — Building solutions around real operational problems.
+- **Simplicity** — Making complex geospatial workflows easier to understand and perform.
+- **Reliability and security** — Prioritizing data integrity, system stability, and responsible information management.
+- **Interoperability** — Connecting existing tools, datasets, and organizational systems.
+- **Operational excellence** — Establishing standardized processes, documentation, and continuous improvement.
+- **Sustainable innovation** — Developing technologies that deliver meaningful, long-term value.
 
-🌐 **Website:** https://topmapsolutions.com  
-📧 **Email:** info@topmapsolutions.com  
-📘 **Facebook:** https://www.facebook.com/topmapsolutions
+## Our Direction
+
+To build a profitable, sustainable, and system-driven geospatial technology company specializing in modern land information systems.
+
+Our primary focus is transforming fragmented land records and disconnected spatial workflows into reliable, secure, and integrated digital ecosystems.
+
+Starting with Philippine land information systems, we aim to establish a strong foundation in cadastral mapping, parcel management, spatial data engineering, and organizational GIS.
+
+As our technologies and operational capabilities mature, we intend to extend our expertise into related fields, including infrastructure, utilities, and international geospatial markets.
+
+Through customer-focused development, standardized processes, operational excellence, and continuous innovation, we aim to create lasting value for the organizations and communities we serve.
+
+**Land information is our foundation. Geospatial innovation is our opportunity.**
+
+## Work With Us
+
+We welcome collaboration with local government units, land professionals, distributors, engineering firms, technology partners, and organizations working to improve land and spatial information management.
+
+- **Website:** https://topmapsolutions.com
+- **Email:** info@topmapsolutions.com
+- **LinkedIn:** https://www.linkedin.com/company/topmap-solutions
+- **Facebook:** https://www.facebook.com/topmapsolutions
 
 <br>
 
 <div align="center">
+  <strong>Better Land Information for Filipinos.</strong>
+  <br>
+  <sub>Starting in Southern Philippines. Building for the future.</sub>
+  <br><br>
   <sub>© 2026 TopMap Solutions · Built in the Philippines 🇵🇭</sub>
 </div>
-```
